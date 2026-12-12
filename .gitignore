@@ -1,0 +1,26 @@
+# 本机配置与运行时产物（含个人 API Key，严禁提交）
+PolyInput.ini
+PolyInput-debug.log
+*.log
+runtime_err.txt
+
+# 调试 / 测试产物
+err_dialog.png
+ime_probe.png
+popup_preview.png
+settings_preview.png
+target_check.png
+test_target.ahk
+
+# 冗余发行包与图标生成中间产物
+AutoHotkey-v2.zip
+icon_src.png
+icon_src_cool.png
+icon_preview_magenta.png
+make_icon.py
+PolyInput.png
+
+# 便携版 AutoHotkey：仅提交运行所需的最小文件
+AutoHotkey/*
+!AutoHotkey/AutoHotkey64.exe
+!AutoHotkey/license.txt
